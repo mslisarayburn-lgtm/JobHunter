@@ -1,5 +1,45 @@
 {
-  "generated_at": "2026-12-14T08:57:24.243016+00:00",
-  "count": 0,
-  "candidates": []
+  "generated_at": "2026-12-15T14:57:04.737683+00:00",
+  "count": 3,
+  "candidates": [
+    {
+      "title": "Senior Product Manager - Quality Systems",
+      "company": "GlaxoSmithKline plc",
+      "location": "Leigh Creek, Moorabool Area",
+      "url": "https://www.adzuna.com.au/details/6004879317?utm_medium=api&utm_source=dbeb8232",
+      "description_snippet": "Business Introduction GSK remains committed to achieving bold commercial ambitions for the future. By 2031, we aim to deliver \u00a340 billion in annual sales, leveraging our existing strong performance momentum to significantly increase our positive impact on the health of billions of patients globally. Our Ahead Together strategy is centered on early intervention to prevent and alter the course of disease, thereby protecting people and supporting healthcare systems. Our diverse portfolio consists \u2026",
+      "created": "2026-12-15T21:12:43Z",
+      "source": "Adzuna",
+      "fit_score": 63,
+      "industry_tier": "Healthcare",
+      "product_type_fit": "Fit",
+      "jd_verified": "No"
+    },
+    {
+      "title": "Product Owner - Policy Migration",
+      "company": "Haylo People",
+      "location": "Sydney, Sydney Region",
+      "url": "https://www.adzuna.com.au/details/6003831763?utm_medium=api&utm_source=dbeb8232",
+      "description_snippet": "HAYLO People are specialists in General Insurance and Personal Injury Recruitment. We're partnered with a leading general insurance organisation who are seeking an experienced Product Owner - Policy Migration to join their team. This is an exciting opportunity for an experienced insurance professional to take ownership of the end-to-end policy migration workstream within a significant technology transformation program. Working closely with Product, Technology and wider business stakeholders, yo\u2026",
+      "created": "2026-12-15T01:17:04Z",
+      "source": "Adzuna",
+      "fit_score": 46,
+      "industry_tier": "Insurance/Super",
+      "product_type_fit": "Fit",
+      "jd_verified": "No"
+    },
+    {
+      "title": "Product Manager",
+      "company": "Selleys",
+      "location": "Padstow, Bankstown Area",
+      "url": "https://www.adzuna.com.au/details/6004070249?utm_medium=api&utm_source=dbeb8232",
+      "description_snippet": "Job Description 12-month fixed-term contract | Commencing late January 2027 Hybrid working arrangements, with our office based in Padstow, Sydney Thrive in a high-performing and entrepreneurial culture where innovation, initiative drive results and deliver outcomes What You\u2019ll Be Doing Take the lead in bringing some of Selleys\u2019 most trusted paint preparation brands to life. As Product & Brand Manager, you\u2019ll shape and deliver consumer-led marketing initiatives across Australia and New Zealand, \u2026",
+      "created": "2026-12-15T06:51:18Z",
+      "source": "Adzuna",
+      "fit_score": 43,
+      "industry_tier": "Other",
+      "product_type_fit": "Fit",
+      "jd_verified": "No"
+    }
+  ]
 }
