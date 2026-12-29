@@ -1,5 +1,45 @@
 {
-  "generated_at": "2026-12-27T23:39:28.998857+00:00",
-  "count": 0,
-  "candidates": []
+  "generated_at": "2026-12-29T02:52:50.635199+00:00",
+  "count": 3,
+  "candidates": [
+    {
+      "title": "Product Manager",
+      "company": "Hpg",
+      "location": "Sydney, Sydney Region",
+      "url": "https://www.adzuna.com.au/details/6023673458?utm_medium=api&utm_source=dbeb8232",
+      "description_snippet": "The Benefits: Global Medical Technology leader Full tactical ownership Varied customer channels Market disrupting Medtech portfolio Varied projects Launches in the pipeline Well reputed culture Attractive salary Flexible, agile & innovative team A global MedTech leader, this organisation invests heavily in R&D, ensuring patients have access to state of the art, life changing technologies. With an ever expanding portfolio across multiple channels and a reputation for developing their people inte\u2026",
+      "created": "2026-12-29T02:01:31Z",
+      "source": "Adzuna",
+      "fit_score": 58,
+      "industry_tier": "Healthcare",
+      "product_type_fit": "Fit",
+      "jd_verified": "No"
+    },
+    {
+      "title": "Product Manager",
+      "company": "Ambu Sdn. Bhd.",
+      "location": "North Sydney, North Sydney Area",
+      "url": "https://www.adzuna.com.au/details/6023673457?utm_medium=api&utm_source=dbeb8232",
+      "description_snippet": "We are seeking a highly motivated and experienced Product Manager to join our Marketing Team. Reporting into the Marketing Manager, you\u2019ll be responsible for developing and executing marketing strategies and plans to build brand awareness and increase market share across Australia and New Zealand for your designated portfolio. If you are excited by the idea of contributing in a fast-paced, high-growth organization where your work can make a real difference, we want you to join our team! What yo\u2026",
+      "created": "2026-12-29T02:01:31Z",
+      "source": "Adzuna",
+      "fit_score": 43,
+      "industry_tier": "Other",
+      "product_type_fit": "Fit",
+      "jd_verified": "No"
+    },
+    {
+      "title": "Product Manager",
+      "company": "Selleys",
+      "location": "Sydney, Sydney Region",
+      "url": "https://www.adzuna.com.au/details/6023673520?utm_medium=api&utm_source=dbeb8232",
+      "description_snippet": "Job Description 12-month fixed-term contract | Commencing late January 2027 Hybrid working arrangements, with our office based in Padstow, Sydney Thrive in a high-performing and entrepreneurial culture where innovation, initiative drive results and deliver outcomes Take the lead in bringing some of Selleys\u2019 most trusted paint preparation brands to life. As Product & Brand Manager, you\u2019ll shape and deliver consumer-led marketing initiatives across Australia and New Zealand, working with well-kno\u2026",
+      "created": "2026-12-29T02:01:32Z",
+      "source": "Adzuna",
+      "fit_score": 43,
+      "industry_tier": "Other",
+      "product_type_fit": "Fit",
+      "jd_verified": "No"
+    }
+  ]
 }
