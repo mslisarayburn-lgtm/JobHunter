@@ -1,43 +1,17 @@
 {
-  "generated_at": "2026-12-30T01:16:32.183195+00:00",
-  "count": 3,
+  "generated_at": "2026-12-31T00:57:54.027302+00:00",
+  "count": 1,
   "candidates": [
     {
       "title": "Product Manager",
-      "company": "Ambu",
-      "location": "Sydney, Sydney Region",
-      "url": "https://www.adzuna.com.au/details/6023673514?utm_medium=api&utm_source=dbeb8232",
-      "description_snippet": "Department: Marketing Australia, ST APAC Employment Type: Full-time We are seeking a highly motivated and experienced Product Manager to join our Marketing Team. Reporting into the Marketing Manager, you\u2019ll be responsible for developing and executing marketing strategies and plans to build brand awareness and increase market share across Australia and New Zealand for your designated portfolio. If you are excited by the idea of contributing in a fast-paced, high-growth organization where your wo\u2026",
-      "created": "2026-12-29T02:01:31Z",
-      "source": "Adzuna",
-      "fit_score": 43,
-      "industry_tier": "Other",
-      "product_type_fit": "Fit",
-      "jd_verified": "No"
-    },
-    {
-      "title": "Product Manager",
-      "company": "Duluxgroup  Pty Ltd",
-      "location": "New South Wales, Australia",
-      "url": "https://www.adzuna.com.au/details/6023673516?utm_medium=api&utm_source=dbeb8232",
-      "description_snippet": "12-month fixed-term contract | Commencing late January 2027 Hybrid working arrangements, with our office based in Padstow, Sydney Thrive in a high-performing and entrepreneurial culture where innovation, initiative drive results and deliver outcomes Job Description 12-month fixed-term contract | Commencing late January 2027 Hybrid working arrangements, with our office based in Padstow, Sydney Thrive in a high-performing and entrepreneurial culture where innovation, initiative drive results and \u2026",
-      "created": "2026-12-29T02:01:32Z",
-      "source": "Adzuna",
-      "fit_score": 43,
-      "industry_tier": "Other",
-      "product_type_fit": "Fit",
-      "jd_verified": "No"
-    },
-    {
-      "title": "Product Manager \u2013 Audience",
-      "company": "Coles",
+      "company": "Netwealth",
       "location": "Melbourne, Melbourne Region",
-      "url": "https://www.adzuna.com.au/details/6024565208?utm_medium=api&utm_source=dbeb8232",
-      "description_snippet": "We\u2019ve been proudly serving Australian communities since 1914 and have grown to become a top 30\u2011listed company on the ASX with a portfolio of iconic homegrown brands. At the heart of our continued success is over 115,000 team members working across the country, all contributing to bringing our customers smiles. You\u2019ll not only get to see your work make a difference, you\u2019ll be part of a team working together to help Australians eat and live better every day. As one of the biggest brands in Austra\u2026",
-      "created": "2026-12-30T02:00:58Z",
+      "url": "https://www.adzuna.com.au/details/6025784598?utm_medium=api&utm_source=dbeb8232",
+      "description_snippet": "About Netwealth Netwealth isn't just a company. We're shaping the future of wealth in Australia. Our award-winning platform and NextGen technology empower advisers and investors to achieve more, and we're proud to be recognised as one of Australia's most innovative FinTech businesses. Since 1999, we've grown rapidly by challenging the status quo. We move fast, think big, and stay agile. Free from unnecessary bureaucracy so we can deliver smarter solutions for our clients and create real impact.\u2026",
+      "created": "2026-12-31T03:49:07Z",
       "source": "Adzuna",
-      "fit_score": 43,
-      "industry_tier": "Other",
+      "fit_score": 66,
+      "industry_tier": "Fintech",
       "product_type_fit": "Fit",
       "jd_verified": "No"
     }
